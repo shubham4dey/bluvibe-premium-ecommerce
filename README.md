@@ -1,60 +1,133 @@
-# BLUVIBE Premium E-Commerce Website
+# 🛒 BLUVIBE Premium E-Commerce Platform
 
-Modern Full Stack PHP E-Commerce Platform.
+<div align="center">
 
-## Features
+![PHP](https://img.shields.io/badge/PHP-Backend-blue)
+![MySQL](https://img.shields.io/badge/MySQL-Database-orange)
+![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-yellow)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-UI-purple)
 
-### User Features
+Enterprise Grade Full Stack E-Commerce Platform built with PHP & MySQL
 
-- User Login/Register
-- Cart System
-- Wishlist
+Premium Shopping Experience • Secure Authentication • Admin Dashboard
+
+</div>
+
+---
+
+## 🚀 Features
+
+### 👤 User Features
+
+- Secure Login & Registration
 - Product Search
-- Category Filter
+- Wishlist System
+- Shopping Cart
 - Newsletter Subscription
-- Reviews
+- Product Reviews
+- Category Filter
+- Responsive Design
 
-### Admin Features
+### ⚙️ Admin Features
 
-- Product CRUD
-- Dashboard
-- Deal Management
-- Review Management
+- Product Management
 - Category Management
+- Deals Management
+- Reviews Management
+- Banner Control
+- Dashboard Analytics
 
-## Tech Stack
+---
 
-Frontend:
+## 📷 Project Screenshots
 
-- HTML
-- CSS
+### 🏠 Home Page
+
+![Home](screenshots/home.png)
+
+---
+
+### 🔐 Login System
+
+![Login](screenshots/login.png)
+
+---
+
+### 🛒 Cart System
+
+![Cart](screenshots/cart.png)
+
+---
+
+### ⚙️ Admin Dashboard
+
+![Admin](screenshots/admin.png)
+
+---
+
+## 🏗 Tech Stack
+
+### Frontend
+
+- HTML5
+- CSS3
 - JavaScript
 - Bootstrap
 
-Backend:
+### Backend
 
 - PHP
 
-Database:
+### Database
 
 - MySQL
 
-## Installation
+---
 
-1. Download Project
+## 📁 Folder Structure
 
-2. Import database.sql
-
-3. Configure db.php
-
-4. Run XAMPP
-
-5. Open:
-
-```text
-localhost/E-Comm
+```bash
+admin/
+asset/
+config/
+includes/
+user/
+screenshots/
+vendor/
 ```
 
-Developer:
+---
 
-Shubham Dey
+## ⚡ Installation
+
+```bash
+git clone repository-link
+
+Import shopvibe_db.sql
+
+Configure config/db.php
+
+Run XAMPP
+
+Open localhost/E-Comm
+```
+
+---
+
+## 🔒 Security Features
+
+- Session Authentication
+- Database Validation
+- Secure Login System
+
+---
+
+## 👨‍💻 Developer
+
+**Shubham Dey**
+
+Software Developer • Full Stack Developer • PHP Developer
+
+---
+
+⭐ If you like this project, give it a Star.
